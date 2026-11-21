@@ -8,7 +8,7 @@
 7. **Explicit value fields:** amounts per coin type, so value conservation in fungible splits and joins is checkable without app-specific parsing. (EVM optimization)
 8. **Detachable data:** the token commits to a data hash, and the data itself is carried optionally.
 9. **Burn-to-bridge transition type:** destination chain, recipient commitment and amount, so a bridge needs no predicate parsing. (EVM optimization)
-9. **Bare mint:** skip unicity mint tx whenever a self-contained unique proof of valid mint (the reason with some extra meta-data) is available. Example: bridging: lock proof with committed owner and token id makes mint tx redundant and removes slot blocking risk; example 2: split tx. _creation needs a unique authenticated origin; spending needs single-spend certification_
+9. **Bare mint:** skip unicity mint tx whenever a self-contained unique proof of valid mint (the reason with some extra meta-data) is available. Example: bridging: lock proof with committed owner and token id makes mint tx redundant and removes slot blocking risk; example 2: split tx. _creation needs a unique authenticated origin; spending needs single-spend certification_ [#1257](https://github.com/ristik/bft-core/issues/1257)
 10. **Algorithm tags:** signature, hash and predicate algorithm identifiers, for post-quantum readiness. (I'd prefer adding a new version of encapsulating structure instead)
 
 **Inclusion proof**
